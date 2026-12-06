@@ -1,7 +1,7 @@
  # Room Occupancy Estimation Using Environmental Sensor Data
 
 **Course:** Introduction to Data Analytics — Final Project  
-**Team Members:** Fiona Marie Real Banzon, Angel Mae, Jelhean, Althea  
+**Team Members:** Fiona Marie Banzon, Angel Mae Bitoon, Jelhean Caballero, Althea Jesse Ibot
 
 ## Project Overview
 This project analyzes high-frequency indoor environmental sensor logs to estimate room occupancy (`0` to `3` people) without cameras. By examining CO2 concentration, ambient light intensity, sound, temperature, and PIR motion readings, we evaluate how indoor conditions differ across occupancy levels and test how accurately a supervised machine-learning classifier can predict headcount compared to a majority-class baseline.
